@@ -14,5 +14,5 @@ window.MYSTERY_PROJECT = Object.freeze({
     ['pages','Ellenőrzött, nyilvános GitHub Pages-verzió']
   ]),
   // Add a checkpoint only after its end-to-end check passes.
-  verified: Object.freeze(['cases','scene','interviews','lab','digital','resolve','media','save','responsive'])
+  verified: Object.freeze(['cases','scene','interviews','lab','digital','resolve','media','save','responsive','pages'])
 });

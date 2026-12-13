@@ -2,6 +2,8 @@
 
 **Angol cím:** Chasing Mysteries: The Key to Secrets
 
+**Játék interneten:** [Megnyitás böngészőben](https://sandorfodi47-sketch.github.io/rejtelyek-nyomaban/)
+
 Nyisd meg a `C:\Játékok\Polygon Noir\index.html` fájlt Edge vagy Chrome böngészővel. A játék telepítés, internetkapcsolat és fiók nélkül fut. Az első indításkor készíts nyomozói profilt, majd a főmenüben nyisd meg az **Ügyiratokat**.
 
 | Ügyirat | Eset | Nehézség |
